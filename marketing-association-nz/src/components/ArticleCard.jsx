@@ -1,8 +1,11 @@
-import React from 'react'
+import React from "react";
 
-const ArticleCard = () => {
+const ArticleCard = ({ title, excerpt }) => {
   return (
-    <div>Article Card</div>
+    <div>
+      <h3>{title}</h3>
+      <p>{excerpt}</p>
+    </div>
   )
 }
 
