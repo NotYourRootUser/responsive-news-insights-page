@@ -2,8 +2,8 @@ import "./Navbar.css";
 
 const Navbar = () => {
   return (
-       <nav className="navbar">
-      <div className="navbar-logo">Marketing Association NZ</div>
+    <nav className="navbar">
+      <div className="navbar-logo">My company</div>
 
       <div className="navbar-links">
         <a href="#">News</a>
