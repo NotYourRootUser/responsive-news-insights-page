@@ -7,7 +7,7 @@ const Hero = () => {
         <h1 className="hero-title">News and insights hub</h1>
 
         <div className="hero-search-row">
-          <form className="hero-search" onSubmit={(e) => e.preventDefault()}>
+          <form className="hero-search">
             <input
               className="hero-input"
               type="text"

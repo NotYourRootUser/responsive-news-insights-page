@@ -11,7 +11,7 @@ const ArticleGrid = () => {
             key={article.id}
             title={article.title}
             excerpt={article.excerpt}
-             image={article.image}
+            image={article.image}
           />
         ))}
       </div>
